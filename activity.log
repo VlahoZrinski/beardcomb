@@ -372,3 +372,4 @@
 2025-11-21 10:16:02 improve caching
 2025-09-29 16:35:02 fix edge case
 2025-10-12 01:54:09 better error handling
+2025-10-26 11:38:24 patch memory leak
